@@ -1,16 +1,16 @@
 import { CONTACT, LINKS, REPO_URL } from "@/utils/site";
 
-const linkClass = "text-on-surface-variant hover:text-primary transition-colors";
+const linkClass = "inline-block py-2 text-on-surface-variant hover:text-primary transition-colors";
 
 export default function Footer() {
   return (
-    <footer className="w-full border-t border-primary/10 py-6">
+    <footer className="w-full border-t border-primary/10 py-4">
       <div className="site-container flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-on-surface-variant text-center md:text-left">
         <p className="mb-0">
           © David Riches · {CONTACT.location}
         </p>
 
-        <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 tracking-wide">
+        <ul className="flex flex-wrap justify-center gap-x-5 tracking-wide">
           <li>
             <a className={linkClass} href={LINKS.github} target="_blank" rel="noopener noreferrer">
               GitHub

@@ -242,7 +242,7 @@ html[data-theme="dark"] {
   }
 
   button {
-    transition: all 0.2s ease-in-out;
+    transition: transform 0.2s ease-in-out, background 0.2s ease-in-out, box-shadow 0.2s ease-in-out, color 0.2s ease-in-out, opacity 0.2s ease-in-out;
     appearance: none;
     padding: 12px 30px;
     cursor: pointer;
@@ -1007,6 +1007,7 @@ html[data-theme="dark"] {
     font-family: var(--font-logo);
     font-weight: 400;
     text-transform: uppercase;
+    white-space: nowrap;
     letter-spacing: -1.5px;
     padding-right: 2px;
     background: var(--logo-fill);

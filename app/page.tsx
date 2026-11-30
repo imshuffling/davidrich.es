@@ -24,9 +24,11 @@ export default function HomePage() {
             <span className="text-on-surface font-semibold">
               Senior front-end engineer
             </span>{" "}
-            and hockey player 🏑 based in Kent.
-            <br /> I build headless commerce and content platforms for brands
-            that care about performance, content, and the teams behind them.
+            and hockey player 🏑 based in Kent.{" "}
+            <span className="lg:block">
+              I build headless commerce and content platforms for brands that
+              care about performance, content, and the teams behind them.
+            </span>
           </p>
           <div className="mt-8 md:mt-10 flex flex-wrap gap-4">
             <a href="#work" className="btn-primary">
@@ -44,17 +46,9 @@ export default function HomePage() {
       {/* Portfolio Section */}
       <div id="work" className="scroll-mt-header">
         <div className="site-container">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-8 md:mb-12 gap-6">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-headline font-bold mb-3">
-                Selected Work
-              </h2>
-              <p className="text-on-surface-variant max-w-2xl mb-0">
-                A collection of commercial projects built for industry-leading
-                brands.
-              </p>
-            </div>
-          </div>
+          <h2 className="text-3xl md:text-4xl font-headline font-bold mb-8 md:mb-12">
+            Selected Work
+          </h2>
         </div>
         <PortfolioSection dataPromise={dataPromise} />
       </div>

@@ -62,7 +62,7 @@ function SideProjectCard({ node }: { node: SideProject }) {
   const { icon, ...iconColor } = visualFor(node.title, "sideProject");
 
   return (
-    <div className="reveal-up p-8 rounded-xl bg-card motion-safe:hover:-translate-y-1 transition-all duration-300 group shadow-sm">
+    <div className="reveal-up p-8 rounded-xl bg-card motion-safe:hover:-translate-y-1 transition-transform duration-300 group shadow-sm">
       <div
         className="w-12 h-12 rounded-lg flex items-center justify-center mb-6"
         style={{ background: iconColor.bg, color: iconColor.color }}
@@ -74,12 +74,12 @@ function SideProjectCard({ node }: { node: SideProject }) {
         <RichText
           as="p"
           html={node.description}
-          className="text-sm leading-relaxed mb-6 text-on-surface-variant"
+          className="text-sm leading-relaxed mb-3 text-on-surface-variant"
         />
       )}
       {link && (
         <a
-          className="font-semibold text-sm flex items-center gap-2 group-hover:gap-3 transition-all text-primary"
+          className="font-semibold text-sm inline-flex items-center gap-2 py-3 -mb-3 group-hover:gap-3 transition-[gap] text-primary"
           href={link}
           target="_blank"
           rel="noopener noreferrer"
