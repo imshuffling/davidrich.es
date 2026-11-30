@@ -17,9 +17,9 @@ export default function Error({
   return (
     <section className="site-container pt-8 pb-14 md:pt-20 md:pb-32">
       <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-extrabold tracking-tighter leading-tight">
-        Oops –{" "}
+        This page{" "}
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-          something went wrong
+          failed to load
         </span>
       </h1>
       <p className="mt-6 text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">

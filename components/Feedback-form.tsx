@@ -50,38 +50,38 @@ export function FeedbackForm() {
       </p>
 
       <div>
-        <label htmlFor="name" className="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label">
-          Full Name
+        <label htmlFor="name" className="block text-sm font-semibold text-on-surface mb-2">
+          Full name
         </label>
         <input
           id="name"
           name="name"
           type="text"
+          autoComplete="name"
           placeholder="Your name"
           required
           aria-required="true"
-          aria-invalid={status === "error"}
         />
       </div>
 
       <div>
-        <label htmlFor="email" className="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label">
-          Email Address
+        <label htmlFor="email" className="block text-sm font-semibold text-on-surface mb-2">
+          Email address
         </label>
         <input
           id="email"
           name="email"
           type="email"
+          autoComplete="email"
           placeholder="hello@example.com"
           required
           aria-required="true"
-          aria-invalid={status === "error"}
         />
       </div>
 
       <div>
-        <label htmlFor="message" className="block text-xs font-bold uppercase tracking-widest text-primary mb-3 font-label">
-          Your Message
+        <label htmlFor="message" className="block text-sm font-semibold text-on-surface mb-2">
+          Your message
         </label>
         <textarea
           id="message"
@@ -90,16 +90,15 @@ export function FeedbackForm() {
           rows={4}
           required
           aria-required="true"
-          aria-invalid={status === "error"}
         />
       </div>
 
-      <div className="button-wrap pt-2">
+      <div className="button-wrap pt-2 flex-col items-stretch md:flex-row md:items-center">
         <button
           type="submit"
           disabled={status === "pending"}
           aria-busy={status === "pending"}
-          className="btn-primary w-full md:w-auto cursor-pointer active:scale-95"
+          className="btn-primary w-full md:w-auto shrink-0 justify-center whitespace-nowrap cursor-pointer active:scale-95"
         >
           {status === "pending" ? "Sending..." : "Send Message"}
         </button>

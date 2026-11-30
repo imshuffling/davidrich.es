@@ -87,7 +87,7 @@ export default function Header() {
   return (
     <>
       <header className={`fixed top-0 w-full z-(--z-header) backdrop-blur-xl ${toggleState ? "bg-surface" : "bg-surface/70 ambient-shadow"}`}>
-        <nav className="header-nav site-container flex items-center justify-between md:grid md:grid-cols-[1fr_auto_1fr]">
+        <nav className="header-nav site-container flex items-center justify-between gap-6 md:grid md:grid-cols-[1fr_auto_1fr]">
           <span onClick={() => setToggleState(false)} className="md:justify-self-start">
             <Link href="/" className="logo-gradient" aria-label="David Riches — home">
               David Riches
@@ -125,14 +125,14 @@ export default function Header() {
             </a>
           </div>
 
-          <div className="flex items-center gap-4 md:justify-self-end">
+          <div className="flex items-center gap-1 -mr-2.5 -my-2.5 md:justify-self-end">
             <ThemeChanger />
             <button
               type="button"
               ref={menuButtonRef}
               aria-label="Main menu"
               aria-expanded={toggleState}
-              className="icon-button md:hidden cursor-pointer text-primary"
+              className="icon-button w-11 h-11 justify-center md:hidden cursor-pointer text-primary"
               onClick={toggle}
             >
               {toggleState ? (
@@ -164,7 +164,7 @@ export default function Header() {
         ref={overlayRef}
         aria-label="Mobile navigation"
         inert={!toggleState}
-        className={`fixed inset-0 z-(--z-menu) flex flex-col items-center justify-center transition-all duration-300 md:hidden ${
+        className={`fixed inset-0 z-(--z-menu) flex flex-col items-center justify-center transition-[opacity,visibility] duration-300 md:hidden ${
           toggleState ? "opacity-100 visible pointer-events-auto" : "opacity-0 invisible pointer-events-none"
         } bg-surface`}
       >

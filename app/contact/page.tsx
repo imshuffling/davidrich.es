@@ -8,10 +8,7 @@ export default function ContactPage() {
   return (
     <>
       {/* Hero */}
-      <header className="site-container pt-8 pb-12 md:pt-20 md:pb-24">
-        <span className="text-primary font-label tracking-widest uppercase text-xs mb-4 block font-bold">
-          Contact
-        </span>
+      <header className="site-container pt-8 pb-8 md:pt-12 md:pb-12">
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-extrabold tracking-tighter leading-tight">
           Let&apos;s build{" "}
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
@@ -34,74 +31,34 @@ export default function ContactPage() {
         </div>
 
         {/* Sidebar */}
-        <div className="lg:col-span-5 flex flex-col gap-8 lg:gap-12 lg:sticky lg:top-header lg:self-start">
-          <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-4 md:mb-6 font-label">
-              Contact Details
-            </h3>
-            <div className="space-y-6">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 bg-primary/15 text-primary">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                  </svg>
-                </div>
-                <div>
-                  <p className="font-semibold text-lg mb-0 text-on-surface">
-                    <a href={`mailto:${CONTACT.email}`} className="text-on-surface hover:text-primary">
-                      {CONTACT.email}
-                    </a>
-                  </p>
-                  <p className="text-sm mb-0 text-on-surface-variant">Always happy to chat</p>
-                </div>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0 bg-tertiary/15 text-tertiary">
-                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                    <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
-                </div>
-                <div>
-                  <p className="font-semibold text-lg mb-0 text-on-surface">{CONTACT.location}</p>
-                  <p className="text-sm mb-0 text-on-surface-variant">{CONTACT.availability}</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div>
-            <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-4 md:mb-6 font-label">
-              Socials
-            </h3>
-            <div className="flex flex-wrap gap-3">
-              <a
-                className="btn-secondary py-3 px-6 text-sm"
-                href={LINKS.github}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+        <address className="lg:col-span-5 not-italic lg:sticky lg:top-header lg:self-start lg:pt-12">
+          <h2 className="text-xl md:text-2xl mb-4">Or reach me directly</h2>
+          <p className="text-lg mb-1">
+            <a href={`mailto:${CONTACT.email}`} className="inline-block py-2 font-semibold">
+              {CONTACT.email}
+            </a>
+          </p>
+          <p className="text-on-surface-variant mb-4">
+            {CONTACT.location} · {CONTACT.availability}
+          </p>
+          <ul className="flex flex-wrap gap-x-6 font-semibold">
+            <li>
+              <a className="inline-block py-2" href={LINKS.github} target="_blank" rel="noopener noreferrer">
                 GitHub
               </a>
-              <a
-                className="btn-secondary py-3 px-6 text-sm"
-                href={LINKS.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+            </li>
+            <li>
+              <a className="inline-block py-2" href={LINKS.linkedin} target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
-              <a
-                className="btn-secondary py-3 px-6 text-sm"
-                href={LINKS.resume}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+            </li>
+            <li>
+              <a className="inline-block py-2" href={LINKS.resume} target="_blank" rel="noopener noreferrer">
                 Resume
               </a>
-            </div>
-          </div>
-        </div>
+            </li>
+          </ul>
+        </address>
       </div>
     </>
   );

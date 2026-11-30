@@ -17,7 +17,7 @@ export default function ThemeChanger() {
       type="button"
       onClick={toggle}
       aria-label="Toggle dark mode"
-      className="icon-button theme-changer-wrapper"
+      className="icon-button theme-changer-wrapper w-11 h-11 justify-center"
     >
       <span className="mode-container">
         <i className="gg-sun" aria-hidden="true"></i>

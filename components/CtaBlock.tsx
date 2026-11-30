@@ -1,4 +1,5 @@
-import { CONTACT } from "@/utils/site";
+import Link from "next/link";
+import { PAGES } from "@/utils/site";
 
 interface CtaBlockProps {
   title: string;
@@ -7,7 +8,7 @@ interface CtaBlockProps {
   href?: string;
 }
 
-export default function CtaBlock({ title, body, label, href = `mailto:${CONTACT.email}` }: CtaBlockProps) {
+export default function CtaBlock({ title, body, label, href = PAGES.contact.path }: CtaBlockProps) {
   return (
     <section className="site-container py-7 md:py-28">
       <div className="relative overflow-hidden rounded-xl editorial-gradient py-10 px-6 md:py-24 md:px-8 text-center text-white">
@@ -16,9 +17,9 @@ export default function CtaBlock({ title, body, label, href = `mailto:${CONTACT.
         <div className="relative max-w-2xl mx-auto">
           <h2 className="text-2xl md:text-5xl font-headline font-bold mb-4 md:mb-6 text-white">{title}</h2>
           <p className="text-base md:text-xl text-primary-fixed leading-relaxed mb-6 md:mb-10">{body}</p>
-          <a href={href} className="btn-white">
+          <Link href={href} className="btn-white">
             {label}
-          </a>
+          </Link>
         </div>
       </div>
     </section>
