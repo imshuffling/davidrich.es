@@ -17,8 +17,8 @@ export default function ServicesPage() {
             Services
           </span>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-headline font-extrabold tracking-tighter leading-tight mb-6">
-            I build{" "}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">web things</span>
+            Headless commerce and content{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">platforms</span>, built properly.
           </h1>
           <p className="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
             I help teams ship fast, scalable front-ends on Next.js, BigCommerce
