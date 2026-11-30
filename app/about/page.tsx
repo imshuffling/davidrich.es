@@ -31,10 +31,10 @@ export default async function AboutPage() {
               About
             </span>
             <h1 className="text-4xl md:text-6xl lg:text-6xl xl:text-7xl font-headline font-extrabold tracking-tighter leading-tight mb-6 md:mb-8">
-              I build things for{" "}
+              I build{" "}
               <span className="whitespace-nowrap">
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                  the web
+                  web things
                 </span>
                 .
               </span>
