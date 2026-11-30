@@ -68,7 +68,7 @@ export const PAGES = {
       "Headless commerce and content platforms, built properly. Front-end engineering on Next.js, BigCommerce and Contentful — with the editorial tooling and performance to back them up.",
     og: {
       alt: "What I can do — headless commerce and content platforms, built properly",
-      eyebrow: "Services & Craft",
+      eyebrow: "Services",
       title: "Headless commerce and content platforms.",
       subtitle:
         "Next.js, BigCommerce and Contentful — with the editorial tooling and performance to back them up.",
